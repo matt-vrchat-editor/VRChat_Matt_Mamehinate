@@ -3468,12 +3468,6 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 2051957678}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &486364248 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 557331675074334579, guid: f7ace481df06b1444acc9a01e0ba30bd,
-    type: 3}
-  m_PrefabInstance: {fileID: 2051957678}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &486364249 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6823485707776563304, guid: f7ace481df06b1444acc9a01e0ba30bd,
@@ -12780,7 +12774,7 @@ PrefabInstance:
     - {fileID: 3124908010203054329, guid: ddac6a2ecda069e41b777d5ea9740e7d, type: 3}
     - {fileID: 1540672130971540356, guid: ddac6a2ecda069e41b777d5ea9740e7d, type: 3}
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 4349368489109252881, guid: ddac6a2ecda069e41b777d5ea9740e7d,
+    - targetCorrespondingSourceObject: {fileID: 5923043873698134984, guid: ddac6a2ecda069e41b777d5ea9740e7d,
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 269098678}
@@ -12789,7 +12783,7 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2133834005}
     m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 7738348710393569458, guid: ddac6a2ecda069e41b777d5ea9740e7d,
+    - targetCorrespondingSourceObject: {fileID: 6865912083026344682, guid: ddac6a2ecda069e41b777d5ea9740e7d,
         type: 3}
       insertIndex: -1
       addedObject: {fileID: 1268948724}
@@ -21740,6 +21734,12 @@ Transform:
     type: 3}
   m_PrefabInstance: {fileID: 846718539}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1185291368 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5923043873698134984, guid: ddac6a2ecda069e41b777d5ea9740e7d,
+    type: 3}
+  m_PrefabInstance: {fileID: 846718539}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1188256451
 GameObject:
   m_ObjectHideFlags: 0
@@ -22116,62 +22116,57 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1888111223}
+    m_TransformParent: {fileID: 1185291368}
     m_Modifications:
-    - target: {fileID: 6627114366782591027, guid: d772d46fb1460884d8a8030e0d7d3503,
-        type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.85
+      value: 0.037939064
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.85
+      value: 0.04619289
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.85
+      value: 0.037939064
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.003595
+      value: -0.0021615184
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.05704
+      value: 0.10062105
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0.081441
+      value: -0.00021613901
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.612499
+      value: -0.06900353
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.7890162
+      value: 0.9933586
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.030932834
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.03662742
+      value: -0.09207202
       objectReference: {fileID: 0}
     - target: {fileID: 6717164383550969827, guid: d772d46fb1460884d8a8030e0d7d3503,
         type: 3}
@@ -22198,8 +22193,7 @@ PrefabInstance:
       propertyPath: m_CastShadows
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents:
-    - {fileID: 6627114366782591027, guid: d772d46fb1460884d8a8030e0d7d3503, type: 3}
+    m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -22267,19 +22261,13 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1294537139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1268948722 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7738348710393569458, guid: ddac6a2ecda069e41b777d5ea9740e7d,
-    type: 3}
-  m_PrefabInstance: {fileID: 846718539}
-  m_PrefabAsset: {fileID: 0}
 --- !u!114 &1268948724
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1268948722}
+  m_GameObject: {fileID: 1268948726}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1bb122659f724ebf85fe095ac02dc339, type: 3}
@@ -22298,6 +22286,12 @@ MonoBehaviour:
     targetObject: {fileID: 0}
   layerPriority: 100
   mergeAnimatorMode: 0
+--- !u!1 &1268948726 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6865912083026344682, guid: ddac6a2ecda069e41b777d5ea9740e7d,
+    type: 3}
+  m_PrefabInstance: {fileID: 846718539}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1280562993
 GameObject:
   m_ObjectHideFlags: 0
@@ -29286,12 +29280,6 @@ Transform:
   - {fileID: 1621024448}
   m_Father: {fileID: 1326326476}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &1888111223 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4349368489109252881, guid: ddac6a2ecda069e41b777d5ea9740e7d,
-    type: 3}
-  m_PrefabInstance: {fileID: 846718539}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1891087314
 GameObject:
   m_ObjectHideFlags: 0
@@ -30375,7 +30363,7 @@ PrefabInstance:
     - target: {fileID: 557331675074334579, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 583500231351358011, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
@@ -30420,7 +30408,7 @@ PrefabInstance:
     - target: {fileID: 807789394623867793, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1114787492479973406, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
@@ -30640,7 +30628,7 @@ PrefabInstance:
     - target: {fileID: 2120567304938888028, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2226291738316665466, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
@@ -31230,7 +31218,7 @@ PrefabInstance:
     - target: {fileID: 6823485707776563304, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7278351301055319525, guid: f7ace481df06b1444acc9a01e0ba30bd,
         type: 3}
@@ -31357,6 +31345,7 @@ PrefabInstance:
     - {fileID: 7278351301055319525, guid: f7ace481df06b1444acc9a01e0ba30bd, type: 3}
     - {fileID: 2076442947026338094, guid: f7ace481df06b1444acc9a01e0ba30bd, type: 3}
     - {fileID: 2391138385737095179, guid: f7ace481df06b1444acc9a01e0ba30bd, type: 3}
+    - {fileID: 557331675074334579, guid: f7ace481df06b1444acc9a01e0ba30bd, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 2226291738316665466, guid: f7ace481df06b1444acc9a01e0ba30bd,
@@ -39346,7 +39335,6 @@ GameObject:
   - component: {fileID: 7850990874537200647}
   - component: {fileID: 7850990874537200648}
   - component: {fileID: 7850990874537200652}
-  - component: {fileID: 7850990874537200650}
   - component: {fileID: 7850990874537200649}
   - component: {fileID: 7850990874537200651}
   m_Layer: 0
@@ -42786,90 +42774,6 @@ MonoBehaviour:
         localOnly: 0
         remoteOnly: 0
         obj: {fileID: 574334462}
-        mode: 0
---- !u!114 &7850990874537200650
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6744805835601832590}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1442.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 1471764794625753088
-  references:
-    version: 2
-    RefIds:
-    - rid: 1471764794625753088
-      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 3
-        name: Acessorios/Band-aids
-        state:
-          actions:
-          - rid: 1471764794625753089
-        saved: 0
-        slider: 0
-        sliderInactiveAtZero: 0
-        securityEnabled: 0
-        defaultOn: 0
-        includeInRest: 0
-        exclusiveOffState: 0
-        enableExclusiveTag: 0
-        exclusiveTag: 
-        resetPhysbones: []
-        hasExitTime: 0
-        enableIcon: 0
-        icon:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        enableDriveGlobalParam: 0
-        driveGlobalParam: 
-        separateLocal: 0
-        localState:
-          actions: []
-        hasTransition: 0
-        transitionStateIn:
-          actions: []
-        transitionStateOut:
-          actions: []
-        transitionTimeIn: 0
-        transitionTimeOut: 0
-        localTransitionStateIn:
-          actions: []
-        localTransitionStateOut:
-          actions: []
-        localTransitionTimeIn: 0
-        localTransitionTimeOut: 0
-        simpleOutTransition: 1
-        defaultSliderValue: 0
-        useGlobalParam: 0
-        globalParam: 
-        holdButton: 0
-        invertRestLogic: 0
-        expandIntoTransition: 1
-    - rid: 1471764794625753089
-      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 1
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        obj: {fileID: 486364248}
         mode: 0
 --- !u!114 &7850990874537200651
 MonoBehaviour:

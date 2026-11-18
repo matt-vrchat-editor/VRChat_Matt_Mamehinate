@@ -749,7 +749,7 @@ Material:
     - _Emission2ndMap_ScrollRotate: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionBlendMask_ScrollRotate: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionBlink: {r: 0, g: 0, b: 3.141593, a: 0}
-    - _EmissionColor: {r: 0.15, g: 1, b: 0.25, a: 1}
+    - _EmissionColor: {r: 0.1490196, g: 1, b: 0.932747, a: 1}
     - _EmissionMap_ScrollRotate: {r: 0, g: 0, b: 0, a: 0}
     - _FurVector: {r: 0, g: 0, b: 1, a: 0.02}
     - _GlitterAtras: {r: 1, g: 1, b: 0, a: 0}
@@ -819,8 +819,8 @@ Material:
     - _ega5: {r: 1, g: 0, b: 0, a: 0}
     - _ega6: {r: 1, g: 0, b: 0, a: 0}
     - _ega7: {r: 1, g: 0, b: 0, a: 0}
-    - _egc0: {r: 0.04998841, g: 0.75, b: 0.14998314, a: 0}
-    - _egc1: {r: 0.29998222, g: 1, b: 0.19998312, a: 1}
+    - _egc0: {r: 0.050913274, g: 0.21480638, b: 0.7490196, a: 0}
+    - _egc1: {r: 0.19990325, g: 0.99191743, b: 1, a: 0.99412525}
     - _egc2: {r: 1, g: 1, b: 1, a: 0}
     - _egc3: {r: 1, g: 1, b: 1, a: 0}
     - _egc4: {r: 1, g: 1, b: 1, a: 0}

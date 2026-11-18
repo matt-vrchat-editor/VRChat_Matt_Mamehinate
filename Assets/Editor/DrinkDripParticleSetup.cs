@@ -70,7 +70,7 @@ public static class DrinkDripParticleSetup {
         AssetDatabase.SaveAssets();
         UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(root.scene);
         UnityEditor.SceneManagement.EditorSceneManager.SaveScene(root.scene);
-        Debug.Log("[DrinkDrip] OK -> jato so com Fist + gatilho (Drink Left/Right)");
+        Debug.Log("[DrinkDrip] OK -> jato com gatilho (gesto Gun) e Drink Left/Right");
     }
 
     static void Configure(ParticleSystem ps, Material mat, Material trailMat) {
@@ -283,7 +283,7 @@ public static class DrinkDripParticleSetup {
         t.hasExitTime = false;
         t.duration = 0f;
         t.AddCondition(AnimatorConditionMode.If, 0f, handParam);
-        t.AddCondition(AnimatorConditionMode.Equals, 1f, gestureParam); // Fist
+        t.AddCondition(AnimatorConditionMode.Equals, 6f, gestureParam); // Gun = index trigger
         t.AddCondition(AnimatorConditionMode.Greater, weight, weightParam);
     }
 
@@ -296,7 +296,7 @@ public static class DrinkDripParticleSetup {
         var notFist = from.AddTransition(to);
         notFist.hasExitTime = false;
         notFist.duration = 0f;
-        notFist.AddCondition(AnimatorConditionMode.NotEqual, 1f, gestureParam);
+        notFist.AddCondition(AnimatorConditionMode.NotEqual, 6f, gestureParam);
 
         var lowTrigger = from.AddTransition(to);
         lowTrigger.hasExitTime = false;
@@ -305,8 +305,11 @@ public static class DrinkDripParticleSetup {
     }
 
     static void AttachMergeAnimator(AnimatorController controller) {
-        var host = FindNamed("C02_GimmickOnly");
-        if (host == null) throw new Exception("Nao achei C02_GimmickOnly");
+        var root = FindNamed("C02_GimmickOnly");
+        if (root == null) throw new Exception("Nao achei C02_GimmickOnly");
+        var drink = root.transform.Find("C02_RoomwearGimmik/Drink");
+        var host = drink != null ? drink.gameObject : null;
+        if (host == null) throw new Exception("Nao achei Drink dentro do gimmick");
 
         var maType = FindType("nadena.dev.modular_avatar.core.ModularAvatarMergeAnimator");
         if (maType == null) throw new Exception("ModularAvatarMergeAnimator missing");
@@ -356,5 +359,5 @@ public static class DrinkDripParticleSetup {
 }
 #endif
 
-// force-fist-v2 2026-11-12T13:15:34.6314410-03:00
+// trigger-gun-v3 2026-11-18
 
