@@ -20385,7 +20385,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f2e40476908ca6043bed90e45764b8af,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3106490667509111954, guid: f2e40476908ca6043bed90e45764b8af,
         type: 3}
@@ -21868,6 +21868,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6255936940918911028}
     m_Modifications:
+    - target: {fileID: 649488811584881747, guid: ae702f353dd499b42826de1a5e39239f,
+        type: 3}
+      propertyPath: parameters.Array.data[1].defaultValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 649488811584881747, guid: ae702f353dd499b42826de1a5e39239f,
+        type: 3}
+      propertyPath: _modularAvatarVersionTag.MinimumVersion
+      value: 1.18.0
+      objectReference: {fileID: 0}
+    - target: {fileID: 649488811584881747, guid: ae702f353dd499b42826de1a5e39239f,
+        type: 3}
+      propertyPath: _modularAvatarVersionTag.UpdatedAtVersion
+      value: 1.18.7
+      objectReference: {fileID: 0}
     - target: {fileID: 2389777992284014858, guid: ae702f353dd499b42826de1a5e39239f,
         type: 3}
       propertyPath: m_Name
@@ -24823,22 +24838,22 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+      objectReference: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
     - target: {fileID: 5317642316258065620, guid: e8649f3f5128fc748a8a34ed76d951aa,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+      objectReference: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
     - target: {fileID: 5846679650335741955, guid: e8649f3f5128fc748a8a34ed76d951aa,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+      objectReference: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
     - target: {fileID: 6428877478169858671, guid: e8649f3f5128fc748a8a34ed76d951aa,
         type: 3}
       propertyPath: m_Materials.Array.data[0]
       value: 
-      objectReference: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+      objectReference: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
     - target: {fileID: 8294112609830756223, guid: e8649f3f5128fc748a8a34ed76d951aa,
         type: 3}
       propertyPath: m_Name
@@ -39324,6 +39339,8 @@ GameObject:
   - component: {fileID: 7850990874537200635}
   - component: {fileID: 7850990874537200633}
   - component: {fileID: 7850990874537200636}
+  - component: {fileID: 7850990874537200701}
+  - component: {fileID: 7850990874537200702}
   - component: {fileID: 7850990874537200640}
   - component: {fileID: 7850990874537200641}
   - component: {fileID: 7850990874537200642}
@@ -39337,6 +39354,7 @@ GameObject:
   - component: {fileID: 7850990874537200652}
   - component: {fileID: 7850990874537200649}
   - component: {fileID: 7850990874537200651}
+  - component: {fileID: 7850990874537200703}
   m_Layer: 0
   m_Name: Mamehinata_PC_kisekae (Windows)
   m_TagString: Untagged
@@ -41662,23 +41680,18 @@ MonoBehaviour:
       type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
       data:
         version: 3
-        name: Cabelo
+        name: Cabelo/Preto
         state:
-          actions:
-          - rid: 7280479401935372316
-          - rid: 7280479401935372317
-          - rid: 7280479424765493248
-          - rid: 7280479424765493249
-          - rid: 7280479424765493250
+          actions: []
         saved: 1
         slider: 0
         sliderInactiveAtZero: 0
         securityEnabled: 0
-        defaultOn: 0
+        defaultOn: 1
         includeInRest: 0
         exclusiveOffState: 0
-        enableExclusiveTag: 0
-        exclusiveTag: 
+        enableExclusiveTag: 1
+        exclusiveTag: Cabelo
         resetPhysbones: []
         hasExitTime: 0
         enableIcon: 0
@@ -41713,56 +41726,6 @@ MonoBehaviour:
         holdButton: 0
         invertRestLogic: 0
         expandIntoTransition: 1
-    - rid: 7280479401935372316
-      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 1
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        obj: {fileID: 1569459753}
-        mode: 0
-    - rid: 7280479401935372317
-      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 1
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        obj: {fileID: 682486185}
-        mode: 1
-    - rid: 7280479424765493248
-      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 1
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        obj: {fileID: 2254454542646069333}
-        mode: 1
-    - rid: 7280479424765493249
-      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 1
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        obj: {fileID: 1228734244}
-        mode: 0
-    - rid: 7280479424765493250
-      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 1
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        obj: {fileID: 6641828332603933815}
-        mode: 1
 --- !u!114 &7850990874537200639
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42947,6 +42910,518 @@ MonoBehaviour:
           guid: b8e3c4f17a2d9048b6c15e9a0d4f7a21
           id: b8e3c4f17a2d9048b6c15e9a0d4f7a21|Assets/AVATAR PRINCIPAL/Animations/Shelter_Color3.anim
           objRef: {fileID: 7400000, guid: b8e3c4f17a2d9048b6c15e9a0d4f7a21, type: 2}
+--- !u!114 &7850990874537200701
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6744805835601832590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1442.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 7280479500000001001
+  references:
+    version: 2
+    RefIds:
+    - rid: 7280479500000001001
+      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 3
+        name: Cabelo/Branco/Verde Grama
+        state:
+          actions:
+          - rid: 7280479500000001002
+          - rid: 7280479500000001003
+          - rid: 7280479500000001004
+          - rid: 7280479500000001005
+          - rid: 7280479500000001006
+          - rid: 7280479500000001007
+          - rid: 7280479500000001008
+          - rid: 7280479500000001009
+          - rid: 7280479500000001010
+        saved: 1
+        slider: 0
+        sliderInactiveAtZero: 0
+        securityEnabled: 0
+        defaultOn: 0
+        includeInRest: 0
+        exclusiveOffState: 0
+        enableExclusiveTag: 1
+        exclusiveTag: Cabelo
+        resetPhysbones: []
+        hasExitTime: 0
+        enableIcon: 0
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        enableDriveGlobalParam: 0
+        driveGlobalParam: 
+        separateLocal: 0
+        localState:
+          actions: []
+        hasTransition: 0
+        transitionStateIn:
+          actions: []
+        transitionStateOut:
+          actions: []
+        transitionTimeIn: 0
+        transitionTimeOut: 0
+        localTransitionStateIn:
+          actions: []
+        localTransitionStateOut:
+          actions: []
+        localTransitionTimeIn: 0
+        localTransitionTimeOut: 0
+        simpleOutTransition: 1
+        defaultSliderValue: 0
+        useGlobalParam: 0
+        globalParam: 
+        holdButton: 0
+        invertRestLogic: 0
+        expandIntoTransition: 1
+    - rid: 7280479500000001002
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 1569459753}
+        mode: 0
+    - rid: 7280479500000001003
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 682486185}
+        mode: 1
+    - rid: 7280479500000001004
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 2254454542646069333}
+        mode: 1
+    - rid: 7280479500000001005
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 1228734244}
+        mode: 0
+    - rid: 7280479500000001006
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 6641828332603933815}
+        mode: 1
+    - rid: 7280479500000001007
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200711}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 9ee558e997afe2f468f229449f30827c|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/Hair_HalfUp_White01.mat
+          objRef: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+    - rid: 7280479500000001008
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200712}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 9ee558e997afe2f468f229449f30827c|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/Hair_HalfUp_White01.mat
+          objRef: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+    - rid: 7280479500000001009
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200713}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 9ee558e997afe2f468f229449f30827c|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/Hair_HalfUp_White01.mat
+          objRef: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+    - rid: 7280479500000001010
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200714}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 9ee558e997afe2f468f229449f30827c|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/Hair_HalfUp_White01.mat
+          objRef: {fileID: 2100000, guid: 9ee558e997afe2f468f229449f30827c, type: 2}
+--- !u!114 &7850990874537200702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6744805835601832590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1442.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 7280479500000002001
+  references:
+    version: 2
+    RefIds:
+    - rid: 7280479500000002001
+      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 3
+        name: Cabelo/Branco/Verde Ciano
+        state:
+          actions:
+          - rid: 7280479500000002002
+          - rid: 7280479500000002003
+          - rid: 7280479500000002004
+          - rid: 7280479500000002005
+          - rid: 7280479500000002006
+          - rid: 7280479500000002007
+          - rid: 7280479500000002008
+          - rid: 7280479500000002009
+          - rid: 7280479500000002010
+        saved: 1
+        slider: 0
+        sliderInactiveAtZero: 0
+        securityEnabled: 0
+        defaultOn: 0
+        includeInRest: 0
+        exclusiveOffState: 0
+        enableExclusiveTag: 1
+        exclusiveTag: Cabelo
+        resetPhysbones: []
+        hasExitTime: 0
+        enableIcon: 0
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        enableDriveGlobalParam: 0
+        driveGlobalParam: 
+        separateLocal: 0
+        localState:
+          actions: []
+        hasTransition: 0
+        transitionStateIn:
+          actions: []
+        transitionStateOut:
+          actions: []
+        transitionTimeIn: 0
+        transitionTimeOut: 0
+        localTransitionStateIn:
+          actions: []
+        localTransitionStateOut:
+          actions: []
+        localTransitionTimeIn: 0
+        localTransitionTimeOut: 0
+        simpleOutTransition: 1
+        defaultSliderValue: 0
+        useGlobalParam: 0
+        globalParam: 
+        holdButton: 0
+        invertRestLogic: 0
+        expandIntoTransition: 1
+    - rid: 7280479500000002002
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 1569459753}
+        mode: 0
+    - rid: 7280479500000002003
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 682486185}
+        mode: 1
+    - rid: 7280479500000002004
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 2254454542646069333}
+        mode: 1
+    - rid: 7280479500000002005
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 1228734244}
+        mode: 0
+    - rid: 7280479500000002006
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 6641828332603933815}
+        mode: 1
+    - rid: 7280479500000002007
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200711}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 537129bc17f041008e78d4d1cfebdde3|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/whiteGreenHairVersion2.mat
+          objRef: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
+    - rid: 7280479500000002008
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200712}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 537129bc17f041008e78d4d1cfebdde3|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/whiteGreenHairVersion2.mat
+          objRef: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
+    - rid: 7280479500000002009
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200713}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 537129bc17f041008e78d4d1cfebdde3|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/whiteGreenHairVersion2.mat
+          objRef: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
+    - rid: 7280479500000002010
+      type: {class: MaterialAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 0}
+        renderer: {fileID: 7850990874537200714}
+        materialIndex: 0
+        mat:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 537129bc17f041008e78d4d1cfebdde3|Assets/MOCHIYAMA_Clothes/NoranekoHalfUp/Material/whiteGreenHairVersion2.mat
+          objRef: {fileID: 2100000, guid: 537129bc17f041008e78d4d1cfebdde3, type: 2}
+--- !u!114 &7850990874537200703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6744805835601832590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1442.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 1471765086922342400
+  references:
+    version: 2
+    RefIds:
+    - rid: 1471765086922342400
+      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 3
+        name: Roupas/Shelter/Color4
+        state:
+          actions:
+          - rid: 1471765086922342401
+        saved: 1
+        slider: 0
+        sliderInactiveAtZero: 0
+        securityEnabled: 0
+        defaultOn: 0
+        includeInRest: 0
+        exclusiveOffState: 0
+        enableExclusiveTag: 1
+        exclusiveTag: ShelterColor
+        resetPhysbones: []
+        hasExitTime: 0
+        enableIcon: 0
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        enableDriveGlobalParam: 0
+        driveGlobalParam: 
+        separateLocal: 0
+        localState:
+          actions: []
+        hasTransition: 0
+        transitionStateIn:
+          actions: []
+        transitionStateOut:
+          actions: []
+        transitionTimeIn: 0
+        transitionTimeOut: 0
+        localTransitionStateIn:
+          actions: []
+        localTransitionStateOut:
+          actions: []
+        localTransitionTimeIn: 0
+        localTransitionTimeOut: 0
+        simpleOutTransition: 1
+        defaultSliderValue: 0
+        useGlobalParam: 0
+        globalParam: 
+        holdButton: 0
+        invertRestLogic: 0
+        expandIntoTransition: 1
+    - rid: 1471765086922342401
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 7400000
+          guid: 16cd9abd1b9bc2542b730d060d58edf5
+          id: 16cd9abd1b9bc2542b730d060d58edf5|Assets/AVATAR PRINCIPAL/Animations/Shelter_Color4.anim
+          objRef: {fileID: 7400000, guid: 16cd9abd1b9bc2542b730d060d58edf5, type: 2}
+--- !u!137 &7850990874537200711 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5298002522511593511, guid: e8649f3f5128fc748a8a34ed76d951aa,
+    type: 3}
+  m_PrefabInstance: {fileID: 1569459752}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7850990874537200712 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5317642316258065620, guid: e8649f3f5128fc748a8a34ed76d951aa,
+    type: 3}
+  m_PrefabInstance: {fileID: 1569459752}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7850990874537200713 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 5846679650335741955, guid: e8649f3f5128fc748a8a34ed76d951aa,
+    type: 3}
+  m_PrefabInstance: {fileID: 1569459752}
+  m_PrefabAsset: {fileID: 0}
+--- !u!137 &7850990874537200714 stripped
+SkinnedMeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 6428877478169858671, guid: e8649f3f5128fc748a8a34ed76d951aa,
+    type: 3}
+  m_PrefabInstance: {fileID: 1569459752}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1818360609 &7850990874650968206
 RotationConstraint:
   m_ObjectHideFlags: 0

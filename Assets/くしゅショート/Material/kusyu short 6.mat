@@ -943,7 +943,7 @@ Material:
     - _AudioLinkDissolveDetailBand: 0
     - _AudioLinkEmission0CenterOutBand: 0
     - _AudioLinkEmission0CenterOutDuration: 1
-    - _AudioLinkEmission0CenterOutSize: 0.5
+    - _AudioLinkEmission0CenterOutSize: 0
     - _AudioLinkEmission1CenterOutBand: 0
     - _AudioLinkEmission1CenterOutDuration: 1
     - _AudioLinkEmission1CenterOutSize: 0
@@ -4176,7 +4176,7 @@ Material:
     - _AudioLinkDefaultValue: {r: 0, g: 0, b: 2, a: 0.75}
     - _AudioLinkDissolveAlpha: {r: 0, g: 0, b: 0, a: 0}
     - _AudioLinkDissolveDetail: {r: 0, g: 0, b: 0, a: 0}
-    - _AudioLinkEmission0CenterOut: {r: 0, g: 1, b: 0, a: 0}
+    - _AudioLinkEmission0CenterOut: {r: 0, g: 1.5, b: 0, a: 0}
     - _AudioLinkEmission1CenterOut: {r: 0, g: 0, b: 0, a: 0}
     - _AudioLinkEmission2CenterOut: {r: 0, g: 0, b: 0, a: 0}
     - _AudioLinkEmission3CenterOut: {r: 0, g: 0, b: 0, a: 0}
@@ -4295,7 +4295,7 @@ Material:
     - _Emission2ndColor: {r: 1, g: 1, b: 1, a: 1}
     - _Emission2ndMap_ScrollRotate: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionAL0Multipliers: {r: 0, g: 1, b: 0, a: 0}
-    - _EmissionAL0StrengthMod: {r: 0, g: 1, b: 0, a: 0}
+    - _EmissionAL0StrengthMod: {r: 0, g: 0.5, b: 0, a: 0}
     - _EmissionAL1Multipliers: {r: 1, g: 1, b: 0, a: 0}
     - _EmissionAL1StrengthMod: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionAL2Multipliers: {r: 1, g: 1, b: 0, a: 0}
