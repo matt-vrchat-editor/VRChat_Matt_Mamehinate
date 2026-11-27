@@ -30,27 +30,9 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 2100000, guid: e5f16de5eced3aa4699766054952b844, type: 2}
-    attribute: m_Materials.Array.data[0]
-    path: ShadowLynxHoodie_mf_color1/Parka
-    classID: 137
-    script: {fileID: 0}
-    flags: 2
-  - serializedVersion: 2
-    curve:
-    - time: 0
       value: {fileID: 2100000, guid: 1c54e574ee8246b4a83ec86b18ddcee1, type: 2}
     attribute: m_Materials.Array.data[0]
     path: ShadowLynxHoodie_mf_color1/Rucksack
-    classID: 137
-    script: {fileID: 0}
-    flags: 2
-  - serializedVersion: 2
-    curve:
-    - time: 0
-      value: {fileID: 2100000, guid: a608aaeb54288624e958de745e855793, type: 2}
-    attribute: m_Materials.Array.data[0]
-    path: ShadowLynxHoodie_mf_color1/Shoes
     classID: 137
     script: {fileID: 0}
     flags: 2
@@ -71,25 +53,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     - serializedVersion: 2
-      path: 3455411768
-      attribute: 0
-      script: {fileID: 0}
-      typeID: 137
-      customType: 21
-      isPPtrCurve: 1
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-    - serializedVersion: 2
       path: 365066092
-      attribute: 0
-      script: {fileID: 0}
-      typeID: 137
-      customType: 21
-      isPPtrCurve: 1
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-    - serializedVersion: 2
-      path: 2392407943
       attribute: 0
       script: {fileID: 0}
       typeID: 137
@@ -99,9 +63,7 @@ AnimationClip:
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
     - {fileID: 2100000, guid: 74ce29f0743b37f46a1deebaa5a839ae, type: 2}
-    - {fileID: 2100000, guid: e5f16de5eced3aa4699766054952b844, type: 2}
     - {fileID: 2100000, guid: 1c54e574ee8246b4a83ec86b18ddcee1, type: 2}
-    - {fileID: 2100000, guid: a608aaeb54288624e958de745e855793, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

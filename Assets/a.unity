@@ -22026,6 +22026,89 @@ GameObject:
     type: 3}
   m_PrefabInstance: {fileID: 1228734243}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1230542181
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2855380161400777556, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915021, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_Name
+      value: AudioLinkAvatar
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328339556915023, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328340110197116, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_Volume
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 8800328340110197116, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
+        type: 3}
+      propertyPath: m_audioClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 7e4c1b9a6d2f4e08b3a5c8d0e1f24679, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6e8e0ee5a3655884ea49447ae9e6e665, type: 3}
 --- !u!1 &1232970124
 GameObject:
   m_ObjectHideFlags: 0
@@ -39355,6 +39438,7 @@ GameObject:
   - component: {fileID: 7850990874537200649}
   - component: {fileID: 7850990874537200651}
   - component: {fileID: 7850990874537200703}
+  - component: {fileID: 7850990874537200704}
   m_Layer: 0
   m_Name: Mamehinata_PC_kisekae (Windows)
   m_TagString: Untagged
@@ -42516,8 +42600,8 @@ MonoBehaviour:
           guid: 
           id: 
           objRef: {fileID: 0}
-        enableDriveGlobalParam: 0
-        driveGlobalParam: 
+        enableDriveGlobalParam: 1
+        driveGlobalParam: LynxColor2
         separateLocal: 0
         localState:
           actions: []
@@ -43133,6 +43217,20 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
+    - rid: 1471765107881541638
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 7400000
+          guid: d2921c382670a4a4cab74b513f200adf
+          id: d2921c382670a4a4cab74b513f200adf|Assets/AVATAR PRINCIPAL/Animations/HairGreenTone_Clothes.anim
+          objRef: {fileID: 7400000, guid: d2921c382670a4a4cab74b513f200adf, type: 2}
     - rid: 7280479500000002001
       type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
       data:
@@ -43149,6 +43247,7 @@ MonoBehaviour:
           - rid: 7280479500000002008
           - rid: 7280479500000002009
           - rid: 7280479500000002010
+          - rid: 1471765107881541638
         saved: 1
         slider: 0
         sliderInactiveAtZero: 0
@@ -43167,8 +43266,8 @@ MonoBehaviour:
           guid: 
           id: 
           objRef: {fileID: 0}
-        enableDriveGlobalParam: 0
-        driveGlobalParam: 
+        enableDriveGlobalParam: 1
+        driveGlobalParam: HairCiano
         separateLocal: 0
         localState:
           actions: []
@@ -43398,6 +43497,85 @@ MonoBehaviour:
           guid: 16cd9abd1b9bc2542b730d060d58edf5
           id: 16cd9abd1b9bc2542b730d060d58edf5|Assets/AVATAR PRINCIPAL/Animations/Shelter_Color4.anim
           objRef: {fileID: 7400000, guid: 16cd9abd1b9bc2542b730d060d58edf5, type: 2}
+--- !u!114 &7850990874537200704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6744805835601832590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1442.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 1471765107881541639
+  references:
+    version: 2
+    RefIds:
+    - rid: 1471765107881541639
+      type: {class: FullController, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 4
+        controllers:
+        - controller:
+            version: 1
+            fileID: 9100000
+            guid: 62e7cb64c9366794e97be0d391aad023
+            id: 62e7cb64c9366794e97be0d391aad023|Assets/AVATAR PRINCIPAL/Animations/HairGreenTone.controller
+            objRef: {fileID: 9100000, guid: 62e7cb64c9366794e97be0d391aad023, type: 2}
+          type: 5
+        menus: []
+        prms: []
+        smoothedPrms: []
+        globalParams:
+        - HairCiano
+        - LynxColor2
+        allNonsyncedAreGlobal: 0
+        ignoreSaved: 0
+        toggleParam: 
+        rootObjOverride: {fileID: 0}
+        rootBindingsApplyToAvatar: 0
+        overwriteLocomotion: 1
+        rewriteBindings: []
+        allowMissingAssets: 0
+        injectParams: []
+        faceTrackingMeshes: []
+        faceTrackingBlendshapeSets: []
+        faceTrackingParameterBehaviors: []
+        visemeDampenMode: 0
+        visemeDampenAmount: 1
+        injectSpsDepthParam: 
+        injectSpsVelocityParam: 
+        controller:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        menu:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        parameters:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        submenu: 
+        removePrefixes: []
+        addPrefix: 
+        useSecurityForToggle: 0
 --- !u!137 &7850990874537200711 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 5298002522511593511, guid: e8649f3f5128fc748a8a34ed76d951aa,
@@ -45224,3 +45402,4 @@ SceneRoots:
   - {fileID: 1608062916}
   - {fileID: 2008584307}
   - {fileID: 595697697}
+  - {fileID: 1230542181}
