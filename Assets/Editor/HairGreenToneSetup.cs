@@ -29,7 +29,8 @@ public static class HairGreenToneSetup {
 
     static readonly string[] SkipMeshes = {
         "socks_long", "socks_short", "socks_belt", "backpack", "backpack_straps",
-        "phone", "band_aid", "headdress", "head_angel"
+        "phone", "band_aid", "headdress", "head_angel",
+        "hat", "wristband"
     };
 
     [InitializeOnLoadMethod]

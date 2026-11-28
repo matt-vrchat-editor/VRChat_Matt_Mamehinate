@@ -980,6 +980,11 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1096909684187046194}
     m_Modifications:
+    - target: {fileID: 2513017891394653347, guid: 7ae26598624579a489dafc1e23631855,
+        type: 3}
+      propertyPath: radius
+      value: 0.015
+      objectReference: {fileID: 0}
     - target: {fileID: 2513017891407121314, guid: 7ae26598624579a489dafc1e23631855,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -1663,6 +1668,11 @@ PrefabInstance:
       propertyPath: m_Materials.Array.data[0]
       value: 
       objectReference: {fileID: 2100000, guid: 90ea54d4859271447befcaeb76ac081b, type: 2}
+    - target: {fileID: 6226650800560887026, guid: 6ceb49077a9a3c64da0a831e7a9e2bcf,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6432307472667555481, guid: 6ceb49077a9a3c64da0a831e7a9e2bcf,
         type: 3}
       propertyPath: m_IsActive
@@ -4780,11 +4790,21 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.006
       objectReference: {fileID: 0}
+    - target: {fileID: 7324446653686384776, guid: 7652be564f422ba44ac9060fea989f76,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a044adbb076246acbe2eeebf863b0222, type: 2}
     - target: {fileID: 7941793400760164479, guid: 7652be564f422ba44ac9060fea989f76,
         type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8556778133022832408, guid: 7652be564f422ba44ac9060fea989f76,
+        type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: a044adbb076246acbe2eeebf863b0222, type: 2}
     - target: {fileID: 8805348433650351671, guid: 7652be564f422ba44ac9060fea989f76,
         type: 3}
       propertyPath: m_LocalPosition.x
@@ -20385,7 +20405,7 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: f2e40476908ca6043bed90e45764b8af,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3106490667509111954, guid: f2e40476908ca6043bed90e45764b8af,
         type: 3}
@@ -22037,7 +22057,7 @@ PrefabInstance:
     - target: {fileID: 2855380161400777556, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
         type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8800328339556915021, guid: 6e8e0ee5a3655884ea49447ae9e6e665,
         type: 3}
@@ -27340,6 +27360,11 @@ PrefabInstance:
         type: 3}
       propertyPath: ColorModule.gradient.maxGradient.key1.r
       value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 852060409156984995, guid: 11f2ebb31ec150647b5729687fae756d,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1117578151834648031, guid: 11f2ebb31ec150647b5729687fae756d,
         type: 3}
@@ -39433,12 +39458,11 @@ GameObject:
   - component: {fileID: 7850990874537200639}
   - component: {fileID: 7850990874537200646}
   - component: {fileID: 7850990874537200647}
-  - component: {fileID: 7850990874537200648}
-  - component: {fileID: 7850990874537200652}
   - component: {fileID: 7850990874537200649}
   - component: {fileID: 7850990874537200651}
   - component: {fileID: 7850990874537200703}
   - component: {fileID: 7850990874537200704}
+  - component: {fileID: 7850990874537200705}
   m_Layer: 0
   m_Name: Mamehinata_PC_kisekae (Windows)
   m_TagString: Untagged
@@ -41033,7 +41057,7 @@ MonoBehaviour:
       type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
       data:
         version: 3
-        name: Roupas/Mendacasual
+        name: Roupas/SuperMands
         state:
           actions:
           - rid: 7280479401935372288
@@ -41304,11 +41328,21 @@ MonoBehaviour:
         remoteOnly: 0
         obj: {fileID: 791497063}
         mode: 0
+    - rid: 1471765132652838939
+      type: {class: ObjectToggleAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 1
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        obj: {fileID: 288068773}
+        mode: 0
     - rid: 7280479392216383499
       type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
       data:
         version: 3
-        name: Roupas/Kurokuma
+        name: Roupas/Kuro Lanterns!
         state:
           actions:
           - rid: 1471764730401521676
@@ -41316,6 +41350,7 @@ MonoBehaviour:
           - rid: 7280479424765493251
           - rid: 1471764730401521677
           - rid: 1471764730401521678
+          - rid: 1471765132652838939
         saved: 1
         slider: 0
         sliderInactiveAtZero: 0
@@ -42639,94 +42674,6 @@ MonoBehaviour:
           guid: 25581092aa639d54f8be4f6b824f4e7a
           id: 25581092aa639d54f8be4f6b824f4e7a|Assets/AVATAR PRINCIPAL/Animations/ShadowLynx_Color2.anim
           objRef: {fileID: 7400000, guid: 25581092aa639d54f8be4f6b824f4e7a, type: 2}
---- !u!114 &7850990874537200648
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6744805835601832590}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1442.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 1471764768703381506
-  references:
-    version: 2
-    RefIds:
-    - rid: 1471764768703381506
-      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 3
-        name: Roupas/Shelter/Color2
-        state:
-          actions:
-          - rid: 1471764768703381507
-        saved: 1
-        slider: 0
-        sliderInactiveAtZero: 0
-        securityEnabled: 0
-        defaultOn: 0
-        includeInRest: 0
-        exclusiveOffState: 0
-        enableExclusiveTag: 1
-        exclusiveTag: ShelterColor
-        resetPhysbones: []
-        hasExitTime: 0
-        enableIcon: 0
-        icon:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        enableDriveGlobalParam: 0
-        driveGlobalParam: 
-        separateLocal: 0
-        localState:
-          actions: []
-        hasTransition: 0
-        transitionStateIn:
-          actions: []
-        transitionStateOut:
-          actions: []
-        transitionTimeIn: 0
-        transitionTimeOut: 0
-        localTransitionStateIn:
-          actions: []
-        localTransitionStateOut:
-          actions: []
-        localTransitionTimeIn: 0
-        localTransitionTimeOut: 0
-        simpleOutTransition: 1
-        defaultSliderValue: 0
-        useGlobalParam: 0
-        globalParam: 
-        holdButton: 0
-        invertRestLogic: 0
-        expandIntoTransition: 1
-    - rid: 1471764768703381507
-      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 0
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        clip:
-          version: 1
-          fileID: 7400000
-          guid: 74a41aaae4b782246a60d9983819ae6b
-          id: 74a41aaae4b782246a60d9983819ae6b|Assets/AVATAR PRINCIPAL/Animations/Shelter_Color2.anim
-          objRef: {fileID: 7400000, guid: 74a41aaae4b782246a60d9983819ae6b, type: 2}
 --- !u!114 &7850990874537200649
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42906,94 +42853,6 @@ MonoBehaviour:
         remoteOnly: 0
         obj: {fileID: 486364242}
         mode: 0
---- !u!114 &7850990874537200652
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6744805835601832590}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  version: 3
-  unityVersion: 2022.3.22f1
-  vrcfuryVersion: 1.1442.0
-  somethingIsBroken: 0
-  config:
-    features: []
-  content:
-    rid: 1471764768703381600
-  references:
-    version: 2
-    RefIds:
-    - rid: 1471764768703381600
-      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
-      data:
-        version: 3
-        name: Roupas/Shelter/Color3
-        state:
-          actions:
-          - rid: 1471764768703381601
-        saved: 1
-        slider: 0
-        sliderInactiveAtZero: 0
-        securityEnabled: 0
-        defaultOn: 0
-        includeInRest: 0
-        exclusiveOffState: 0
-        enableExclusiveTag: 1
-        exclusiveTag: ShelterColor
-        resetPhysbones: []
-        hasExitTime: 0
-        enableIcon: 0
-        icon:
-          version: 1
-          fileID: 0
-          guid: 
-          id: 
-          objRef: {fileID: 0}
-        enableDriveGlobalParam: 0
-        driveGlobalParam: 
-        separateLocal: 0
-        localState:
-          actions: []
-        hasTransition: 0
-        transitionStateIn:
-          actions: []
-        transitionStateOut:
-          actions: []
-        transitionTimeIn: 0
-        transitionTimeOut: 0
-        localTransitionStateIn:
-          actions: []
-        localTransitionStateOut:
-          actions: []
-        localTransitionTimeIn: 0
-        localTransitionTimeOut: 0
-        simpleOutTransition: 1
-        defaultSliderValue: 0
-        useGlobalParam: 0
-        globalParam: 
-        holdButton: 0
-        invertRestLogic: 0
-        expandIntoTransition: 1
-    - rid: 1471764768703381601
-      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
-      data:
-        version: 0
-        desktopActive: 0
-        androidActive: 0
-        localOnly: 0
-        remoteOnly: 0
-        clip:
-          version: 1
-          fileID: 7400000
-          guid: b8e3c4f17a2d9048b6c15e9a0d4f7a21
-          id: b8e3c4f17a2d9048b6c15e9a0d4f7a21|Assets/AVATAR PRINCIPAL/Animations/Shelter_Color3.anim
-          objRef: {fileID: 7400000, guid: b8e3c4f17a2d9048b6c15e9a0d4f7a21, type: 2}
 --- !u!114 &7850990874537200701
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -43436,7 +43295,7 @@ MonoBehaviour:
       type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
       data:
         version: 3
-        name: Roupas/Shelter/Color4
+        name: Roupas/Shelter/Vasco Preta
         state:
           actions:
           - rid: 1471765086922342401
@@ -43576,6 +43435,94 @@ MonoBehaviour:
         removePrefixes: []
         addPrefix: 
         useSecurityForToggle: 0
+--- !u!114 &7850990874537200705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6744805835601832590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9e94e501a2d4c95bff3d5601013d923, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 3
+  unityVersion: 2022.3.22f1
+  vrcfuryVersion: 1.1442.0
+  somethingIsBroken: 0
+  config:
+    features: []
+  content:
+    rid: 1471765132652838937
+  references:
+    version: 2
+    RefIds:
+    - rid: 1471765132652838937
+      type: {class: Toggle, ns: VF.Model.Feature, asm: VRCFury}
+      data:
+        version: 3
+        name: Roupas/Shelter/Batman
+        state:
+          actions:
+          - rid: 1471765132652838938
+        saved: 1
+        slider: 0
+        sliderInactiveAtZero: 0
+        securityEnabled: 0
+        defaultOn: 0
+        includeInRest: 0
+        exclusiveOffState: 0
+        enableExclusiveTag: 1
+        exclusiveTag: ShelterColor
+        resetPhysbones: []
+        hasExitTime: 0
+        enableIcon: 0
+        icon:
+          version: 1
+          fileID: 0
+          guid: 
+          id: 
+          objRef: {fileID: 0}
+        enableDriveGlobalParam: 0
+        driveGlobalParam: 
+        separateLocal: 0
+        localState:
+          actions: []
+        hasTransition: 0
+        transitionStateIn:
+          actions: []
+        transitionStateOut:
+          actions: []
+        transitionTimeIn: 0
+        transitionTimeOut: 0
+        localTransitionStateIn:
+          actions: []
+        localTransitionStateOut:
+          actions: []
+        localTransitionTimeIn: 0
+        localTransitionTimeOut: 0
+        simpleOutTransition: 1
+        defaultSliderValue: 0
+        useGlobalParam: 0
+        globalParam: 
+        holdButton: 0
+        invertRestLogic: 0
+        expandIntoTransition: 1
+    - rid: 1471765132652838938
+      type: {class: AnimationClipAction, ns: VF.Model.StateAction, asm: VRCFury}
+      data:
+        version: 0
+        desktopActive: 0
+        androidActive: 0
+        localOnly: 0
+        remoteOnly: 0
+        clip:
+          version: 1
+          fileID: 7400000
+          guid: b345d613149e774448172aaddfdb6d15
+          id: b345d613149e774448172aaddfdb6d15|Assets/AVATAR PRINCIPAL/Animations/Shelter_Color5.anim
+          objRef: {fileID: 7400000, guid: b345d613149e774448172aaddfdb6d15, type: 2}
 --- !u!137 &7850990874537200711 stripped
 SkinnedMeshRenderer:
   m_CorrespondingSourceObject: {fileID: 5298002522511593511, guid: e8649f3f5128fc748a8a34ed76d951aa,

@@ -3520,7 +3520,7 @@ Material:
     - m_start_BonusSliders: 0
     - m_start_CRT: 0
     - m_start_CenterOutDissolve: 0
-    - m_start_ColorAdjust: 0
+    - m_start_ColorAdjust: 1
     - m_start_CubeMap: 0
     - m_start_Decal0: 0
     - m_start_Decal0AudioLink: 0
@@ -3992,8 +3992,8 @@ Material:
     - s_start_LookAtRedMask: 1
     - s_start_LookAtVisibility: 0
     - s_start_MainHueShift: 1
-    - s_start_MainHueShiftAL: 0
-    - s_start_MainHueShiftGlobalMask: 0
+    - s_start_MainHueShiftAL: 1
+    - s_start_MainHueShiftGlobalMask: 1
     - s_start_MaskingMenu: 0
     - s_start_Matcap0AudioLink: 0
     - s_start_Matcap0Blending: 1
@@ -4032,8 +4032,8 @@ Material:
     - s_start_MultilayerShadowMap: 0
     - s_start_OutlineAlphaDistanceFade: 0
     - s_start_OutlineColorAdjust: 0
-    - s_start_OutlineFixedSize: 0
-    - s_start_OutlineLighting: 0
+    - s_start_OutlineFixedSize: 1
+    - s_start_OutlineLighting: 1
     - s_start_OutlineRenderingOptions: 0
     - s_start_OutlineZOffset: 0
     - s_start_PBRSecondSpecular: 0

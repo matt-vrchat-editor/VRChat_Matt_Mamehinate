@@ -21,27 +21,9 @@ AnimationClip:
   - serializedVersion: 2
     curve:
     - time: 0
-      value: {fileID: 2100000, guid: d5569f3a0f20d314bb5b19fce9b5c273, type: 2}
-    attribute: m_Materials.Array.data[0]
-    path: black_white/hat
-    classID: 137
-    script: {fileID: 0}
-    flags: 2
-  - serializedVersion: 2
-    curve:
-    - time: 0
       value: {fileID: 2100000, guid: 0d33884eb7fac864a8f89bb74c1e8f40, type: 2}
     attribute: m_Materials.Array.data[0]
     path: black_white/pants
-    classID: 137
-    script: {fileID: 0}
-    flags: 2
-  - serializedVersion: 2
-    curve:
-    - time: 0
-      value: {fileID: 2100000, guid: 573f46e184e865e43bc6a3702a893453, type: 2}
-    attribute: m_Materials.Array.data[0]
-    path: black_white/wristband
     classID: 137
     script: {fileID: 0}
     flags: 2
@@ -107,25 +89,7 @@ AnimationClip:
   m_ClipBindingConstant:
     genericBindings:
     - serializedVersion: 2
-      path: 4053334518
-      attribute: 0
-      script: {fileID: 0}
-      typeID: 137
-      customType: 21
-      isPPtrCurve: 1
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-    - serializedVersion: 2
       path: 69241205
-      attribute: 0
-      script: {fileID: 0}
-      typeID: 137
-      customType: 21
-      isPPtrCurve: 1
-      isIntCurve: 0
-      isSerializeReferenceCurve: 0
-    - serializedVersion: 2
-      path: 2498018262
       attribute: 0
       script: {fileID: 0}
       typeID: 137
@@ -188,9 +152,7 @@ AnimationClip:
       isIntCurve: 0
       isSerializeReferenceCurve: 0
     pptrCurveMapping:
-    - {fileID: 2100000, guid: d5569f3a0f20d314bb5b19fce9b5c273, type: 2}
     - {fileID: 2100000, guid: 0d33884eb7fac864a8f89bb74c1e8f40, type: 2}
-    - {fileID: 2100000, guid: 573f46e184e865e43bc6a3702a893453, type: 2}
     - {fileID: 2100000, guid: a16aeda46028dbf4087024b1b0dc92f3, type: 2}
     - {fileID: 2100000, guid: ff3201ff456d1124b910599f7f346404, type: 2}
     - {fileID: 2100000, guid: ef7be88b8191bb64db529d225b3904f0, type: 2}

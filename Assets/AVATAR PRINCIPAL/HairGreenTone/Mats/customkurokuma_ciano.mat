@@ -65,11 +65,11 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BaseColorMap:
-        m_Texture: {fileID: 2800000, guid: fef812a11107b3840bcca18e86a93a97, type: 3}
+        m_Texture: {fileID: 2800000, guid: ab1a3d332d8e64d40a29e5e4c6498109, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _BaseMap:
-        m_Texture: {fileID: 2800000, guid: fef812a11107b3840bcca18e86a93a97, type: 3}
+        m_Texture: {fileID: 2800000, guid: ab1a3d332d8e64d40a29e5e4c6498109, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Bump2ndMap:
@@ -133,7 +133,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _EmissionMap:
-        m_Texture: {fileID: 2800000, guid: 9dd4c4a1e2485f12673f93c748036093, type: 3}
+        m_Texture: {fileID: 2800000, guid: 76037db6ff66914438e4a5f5c25852e0, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Emissive_Tex:
@@ -193,7 +193,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MainTex:
-        m_Texture: {fileID: 2800000, guid: fef812a11107b3840bcca18e86a93a97, type: 3}
+        m_Texture: {fileID: 2800000, guid: ab1a3d332d8e64d40a29e5e4c6498109, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _MatCap2ndBlendMask:
@@ -241,7 +241,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OutlineTex:
-        m_Texture: {fileID: 2800000, guid: f86715cf00bca7e342598cd0de59dbec, type: 3}
+        m_Texture: {fileID: 2800000, guid: ab1a3d332d8e64d40a29e5e4c6498109, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _OutlineVectorTex:
