@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 86b8c69d32ec35e44817628525c523fc
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 6d72435d7a85de74f8718c4d98a8c5c4, type: 3}
+  source: {fileID: 3493291955490051683, guid: c236c415d867b4e4bb2a6ab39170c4b1, type: 3}
+  removeVertexColor: 1
