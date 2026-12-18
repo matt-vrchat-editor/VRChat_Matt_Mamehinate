@@ -28,3 +28,13 @@ MonoBehaviour:
     saved: 0
     defaultValue: 0
     networkSynced: 1
+  - name: ChestShelter
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
+  - name: ChestMende
+    valueType: 2
+    saved: 1
+    defaultValue: 0
+    networkSynced: 1
