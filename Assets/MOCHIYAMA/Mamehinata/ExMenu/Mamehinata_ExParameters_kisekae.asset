@@ -30,11 +30,26 @@ MonoBehaviour:
     networkSynced: 1
   - name: ChestShelter
     valueType: 2
-    saved: 1
+    saved: 0
     defaultValue: 0
     networkSynced: 1
   - name: ChestMende
     valueType: 2
-    saved: 1
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+  - name: NatalWear
+    valueType: 2
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+  - name: NatalRena
+    valueType: 2
+    saved: 0
+    defaultValue: 0
+    networkSynced: 1
+  - name: NatalNatalina
+    valueType: 2
+    saved: 0
     defaultValue: 0
     networkSynced: 1

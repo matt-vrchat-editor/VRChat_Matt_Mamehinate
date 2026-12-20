@@ -18,8 +18,11 @@ static class CrossPlatformMaParametersFix {
     const string WindowsAvatarName = "Mamehinata_PC_kisekae (Windows)";
 
     static readonly (string name, float defaultValue, bool saved)[] SyncedBools = {
-        ("ChestShelter", 0f, true),
-        ("ChestMende", 0f, true),
+        ("ChestShelter", 0f, false),
+        ("ChestMende", 0f, false),
+        ("NatalWear", 0f, false),
+        ("NatalRena", 0f, false),
+        ("NatalNatalina", 0f, false),
     };
 
     static bool applying;
